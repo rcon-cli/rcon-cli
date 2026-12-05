@@ -2,4 +2,4 @@
 rcon-cli
 ## new self hosted Linux panel web/game/mail server
 
-gyros://vorqul.com
+https://vorqul.com
